@@ -1,0 +1,1658 @@
+html {
+    height: 100%;
+    margin: 0 auto
+}
+
+body {
+    background-color: #f5f5f5;
+    height: 100%
+}
+
+html,
+body,
+ul,
+li,
+p {
+    margin: 0;
+    padding: 0
+}
+
+li {
+    list-style: none
+}
+
+:root {
+    --skeleton-color: #eee
+}
+
+html>img,
+head>img,
+body>img {
+    z-index: -10;
+    opacity: 0;
+    display: none;
+    position: absolute;
+    top: 0;
+    left: 0
+}
+
+.xm-link {
+    text-decoration: none;
+    display: inline-block
+}
+
+.xm-link.xm-button {
+    background-color: transparent;
+    background-color: initial
+}
+
+.xm-button {
+    color: #fff;
+    background-color: #ff6700;
+    padding: .04688rem
+}
+
+.xm-text {
+    display: inline-block;
+}
+
+.xm-text a {
+    color: #00f;
+    text-decoration: underline
+}
+
+.xm-text sub,
+.xm-text sup {
+    font-feature-settings: "tnum";
+    vertical-align: super;
+    font-size: .4em;
+    font-weight: 400;
+    top: -.6em;
+    left: .6em
+}
+
+.xm-blur {
+    opacity: .3 !important
+}
+
+.hide {
+    display: none !important
+}
+
+.xm-page-hide {
+    height: 0;
+    position: absolute
+}
+
+.xm-update {
+    position: relative
+}
+
+.xm-update:after {
+    content: "";
+    border: .00781rem solid #ff0;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0
+}
+
+.xm-picture .xm-img {
+    width: 100%
+}
+
+.xm-img {
+    color: transparent
+}
+
+.xm-img[src=""],
+.xm-img:not([src]) {
+    visibility: hidden
+}
+
+.xm-picture {
+    display: inline-flex
+}
+
+html[data-mi-dir=rtl] .xm-text,
+.gcc .xm-text,
+.sa .xm-text,
+.ma-ar .xm-text,
+.ae-ar .xm-text,
+.sa-ar .xm-text,
+.eg .xm-text {
+    display: block
+}
+
+
+.section {
+    background-repeat: no-repeat;
+    margin-bottom: -1px;
+    position: relative
+}
+
+.xm-page-area>main,
+.xm-page-area_mobile>main {
+    z-index: 1;
+    position: relative
+}
+
+.xm-page-area>main {
+    width: 100% !important
+}
+.th .xm-text,
+.mm .xm-text,
+.kh .xm-text {
+    line-height: 1.5 !important
+}
+
+:lang(ko-KR),
+
+
+html {
+    -webkit-text-size-adjust: 100%;
+    -moz-text-size-adjust: 100%;
+    -ms-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    font-family: sans-serif
+}
+
+body {
+    margin: 0
+}
+
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+main,
+menu,
+nav,
+section,
+summary {
+    display: block
+}
+
+audio,
+canvas,
+progress,
+video {
+    vertical-align: baseline;
+    display: inline-block
+}
+
+audio:not([controls]) {
+    height: 0;
+    display: none
+}
+
+[hidden],
+template {
+    display: none
+}
+
+a {
+    background-color: transparent
+}
+
+a:active,
+a:hover {
+    outline: 0
+}
+
+abbr[title] {
+    border-bottom: .00391rem dotted
+}
+
+b,
+strong {
+    font-weight: 700
+}
+
+dfn {
+    font-style: italic
+}
+
+h1 {
+    margin: .67em 0;
+    font-size: 2em
+}
+
+mark {
+    color: #000;
+    background: #ff0
+}
+
+small {
+    font-size: 80%
+}
+
+img {
+    border: 0
+}
+
+svg:not(:root) {
+    overflow: hidden
+}
+
+figure {
+    margin: 1em .15625rem
+}
+
+hr {
+    box-sizing: content-box;
+    height: 0
+}
+
+pre {
+    overflow: auto
+}
+
+code,
+kbd,
+pre,
+samp {
+    font-family: monospace, sans-serif;
+    font-size: 1em
+}
+
+button,
+input,
+optgroup,
+select,
+textarea {
+    color: inherit;
+    font: inherit;
+    margin: 0
+}
+
+button {
+    overflow: visible
+}
+
+button,
+select {
+    text-transform: none
+}
+
+button {
+    cursor: pointer;
+    -webkit-appearance: button;
+    -moz-appearance: button;
+    -ms-appearance: button;
+    appearance: button
+}
+
+html input[type=button] {
+    cursor: pointer;
+    -webkit-appearance: button;
+    -moz-appearance: button;
+    -ms-appearance: button;
+    appearance: button
+}
+
+input[type=reset] {
+    cursor: pointer;
+    -webkit-appearance: button;
+    -moz-appearance: button;
+    -ms-appearance: button;
+    appearance: button
+}
+
+input[type=submit] {
+    cursor: pointer;
+    -webkit-appearance: button;
+    -moz-appearance: button;
+    -ms-appearance: button;
+    appearance: button
+}
+
+button[disabled],
+html input[disabled] {
+    cursor: default
+}
+
+input {
+    line-height: normal
+}
+
+input[type=checkbox] {
+    box-sizing: border-box;
+    padding: 0
+}
+
+input[type=radio] {
+    box-sizing: border-box;
+    padding: 0
+}
+
+input[type=number]::-webkit-inner-spin-button {
+    height: auto
+}
+
+input[type=number]::-webkit-outer-spin-button {
+    height: auto
+}
+
+input[type=search] {
+    box-sizing: content-box;
+    -webkit-appearance: textfield;
+    -moz-appearance: textfield;
+    -ms-appearance: textfield;
+    appearance: textfield
+}
+
+input[type=search]::-webkit-search-cancel-button {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    -ms-appearance: none;
+    appearance: none
+}
+
+input[type=search]::-webkit-search-decoration {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    -ms-appearance: none;
+    appearance: none
+}
+
+fieldset {
+    border: .00391rem solid silver;
+    margin: 0 .00781rem;
+    padding: .35em .625em .75em
+}
+
+legend {
+    border: 0;
+    padding: 0
+}
+
+textarea {
+    overflow: auto
+}
+
+optgroup {
+    font-weight: 700
+}
+
+table {
+    border-collapse: collapse;
+    border-spacing: 0
+}
+
+td,
+th {
+    padding: 0
+}
+
+body {
+    color: #757575;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-color: #f5f5f5;
+    font-size: .05469rem;
+    line-height: 1.5
+}
+
+a {
+    color: #757575;
+    text-decoration: none
+}
+
+p>a {
+    color: #ff6700
+}
+
+p>a:hover {
+    text-decoration: underline
+}
+
+ul,
+li,
+dl,
+dt,
+dd {
+    margin: 0;
+    padding: 0;
+    list-style: none
+}
+
+sub,
+sup {
+    vertical-align: baseline;
+    font-size: 75%;
+    line-height: 0;
+    position: relative
+}
+
+sup {
+    top: -.5em
+}
+
+sub {
+    bottom: -.25em
+}
+
+
+
+
+
+
+
+
+
+
+
+.eco_name-radius {
+    border-radius: .01563rem;
+    font-size: .15625rem;
+    line-height: .22656rem
+}
+
+
+
+
+
+.eco_ksp-item {
+    padding: .11719rem .13672rem
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.price-common .price-common .price-common .price-common .xm-price--current .price-common .price-common .xm-price--sale .xm-price__label,
+.price-common .xm-price--sale .price-common .xm-price--origin .price-common .xm-price--origin .scroll-common .slick-slider .slick-dots li>button {
+    text-indent: -39.0586rem;
+    background-color: transparent;
+    border: .00781rem solid #fff;
+    border-radius: 50%;
+    width: .05469rem;
+    height: .05469rem;
+    padding: 0
+}
+
+.scroll-common .slick-slider .slick-dots li.slick-active>button {
+    background-color: #fff
+}
+
+.scroll-common .slick-slider .scroll-common .slick-slider .scroll-common .slick-slider .scroll-common-grey .slick-slider .slick-dots li>button {
+    text-indent: -39.0586rem;
+    background-color: transparent;
+    border: .00781rem solid #fff;
+    border-radius: 50%;
+    width: .05469rem;
+    height: .05469rem;
+    padding: 0
+}
+
+
+
+:root {
+    --brand-orange: #ff6900;
+    --outline-color: var(--brand-orange)
+}
+
+:focus-visible {
+    outline: 2px solid #ff6900;
+    outline: .00781rem solid var(--outline-color, var(--brand-orange));
+    outline-offset: .00781rem
+}
+
+#root {
+    flex-flow: column;
+    min-width: 1226px;
+    min-height: 100%;
+    display: flex
+}
+
+#review-root {
+    min-height: 100vh
+}
+
+a {
+    color: inherit;
+    font-size: 14px;
+    text-decoration: none
+}
+
+.container {
+    width: 1226px;
+    margin: 0 auto
+}
+
+main {
+    font-size: 16px;
+    display: inline-block
+}
+
+body {
+    color: var(--title-dark);
+    background-color: var(--background-base)
+}
+
+input,
+select,
+textarea {
+    background-color: var(--background-card-bg);
+    border-color: var(--title-dark)
+}
+
+[class^=root-product] .mi-energy-label.mi-energy-label--light {
+    color: var(--text-light)
+}
+
+.mi-energy-label.mi-energy-label--dark {
+    color: var(--text-dark)
+}
+
+.mi-energy-label.mi-energy-label--row {
+    --column-repeat-count: auto-fill;
+    --column-track-size: 200px;
+    --grid-column-gap: var(--item-gap)
+}
+
+.mi-energy-label.mi-energy-label--two {
+    flex-wrap: wrap;
+    display: flex
+}
+
+
+.site-footer__sic-logo .sic-logo-img {
+    width: var(--logo-size)
+}
+
+.div1.fly-birds-page_3852ca25b2 {
+    z-index: 1;
+    box-sizing: border-box;
+    background-color: #fff;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    width: 10rem;
+    margin: 0 auto;
+    display: flex;
+    overflow: hidden
+}
+
+.div1.fly-birds-page_3852ca25b2 .div2 {
+    z-index: 7;
+    box-sizing: border-box;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    width: 10rem;
+    height: 6.05469rem;
+    display: flex
+}
+
+.div1.fly-birds-page_3852ca25b2 .div2 .image3 {
+    z-index: 0;
+    width: 10rem;
+    height: 6.05469rem
+}
+
+.div1.fly-birds-page_3852ca25b2 .div2 .div4 {
+    z-index: 2;
+    box-sizing: border-box;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    width: 6.82031rem;
+    min-height: auto;
+    margin-top: -5.23828rem;
+    display: flex
+}
+
+.div1.fly-birds-page_3852ca25b2 .div2 .div4 .image5 {
+    width: 6.82031rem;
+    height: .70703rem
+}
+
+.div1.fly-birds-page_3852ca25b2 .div2 .div4 .div5 {
+    box-sizing: border-box;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    width: 6.82031rem;
+    min-height: .35156rem;
+    display: flex
+}
+
+.div1.fly-birds-page_3852ca25b2 .div2 .div4 .div5 .product_name_text1 {
+    color: #000;
+    text-align: center;
+    width: 6.82031rem;
+    font-size: .29688rem;
+    line-height: .33594rem
+}
+
+.div1.fly-birds-page_3852ca25b2 .div2 .div4 .div5 .div_cable {
+    box-sizing: border-box;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    width: 6.82031rem;
+    min-height: .35156rem;
+    display: flex
+}
+
+.div1.fly-birds-page_3852ca25b2 .div2 .div4 .div5 .div_cable .product_name_text3 {
+    color: #000;
+    text-align: center;
+    max-width: 6.25rem;
+    font-size: .29688rem;
+    line-height: .33594rem
+}
+
+.div1.fly-birds-page_3852ca25b2 .div2 .div4 .div5 .div_cable .product_name_text2 {
+    box-sizing: border-box;
+    color: #000;
+    text-align: center;
+    border: .01563rem solid #000;
+    border-radius: .07813rem;
+    min-width: .39063rem;
+    min-height: .28906rem;
+    margin-left: .11719rem;
+    padding: 0 .10156rem;
+    font-size: .19531rem;
+    font-weight: 600;
+    line-height: .23438rem
+}
+
+.div1.fly-birds-page_3852ca25b2 .div2 .div4 .div6 {
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    width: 6rem;
+    min-height: .41016rem;
+    margin-top: .11719rem;
+    display: flex
+}
+
+.div1.fly-birds-page_3852ca25b2 .div2 .div4 .div6 .split_text3354 {
+    color: #000;
+    text-align: center;
+    width: 6rem;
+    font-size: .1875rem;
+    line-height: .21484rem
+}
+
+.div1.fly-birds-page_3852ca25b2 .div2 .div4 .div_price {
+    color: #000;
+    text-align: center;
+    margin-top: .19531rem
+}
+
+.div1.fly-birds-page_3852ca25b2 .div2 .div8 {
+    z-index: 1;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    width: 6.04297rem;
+    min-height: .10156rem;
+    margin-top: 3rem;
+    display: flex
+}
+
+.div1.fly-birds-page_3852ca25b2 .div2 .div8 .split_text3351 {
+    color: #788796;
+    text-align: center;
+    width: 6.04297rem;
+    font-size: .10156rem;
+    line-height: .11719rem
+}
+
+.div1.fly-birds-page_3852ca25b2 .div9 {
+    z-index: 6;
+    box-sizing: border-box;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    width: 10rem;
+    height: 5.27344rem;
+    display: flex
+}
+
+.div1.fly-birds-page_3852ca25b2 .div9 .image10 {
+    z-index: 0;
+    width: 10rem;
+    height: 5.27344rem
+}
+
+.div1.fly-birds-page_3852ca25b2 .div9 .div11 {
+    z-index: 1;
+    box-sizing: border-box;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    width: 2.51953rem;
+    min-height: 2.08203rem;
+    margin-left: -4.52344rem;
+    display: flex
+}
+
+.div1.fly-birds-page_3852ca25b2 .div9 .div11 .div12 {
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    width: 2.625rem;
+    min-height: .51563rem;
+    display: flex
+}
+
+.div1.fly-birds-page_3852ca25b2 .div9 .div11 .div12 .split_text3350 {
+    color: #000;
+    width: 2.625rem;
+    font-size: .23438rem;
+    line-height: .27344rem
+}
+
+.div1.fly-birds-page_3852ca25b2 .div9 .div11 .div12 .split_text3350:not(:-webkit-any(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi))) {
+    text-align: left
+}
+
+.div1.fly-birds-page_3852ca25b2 .div9 .div11 .div12 .split_text3350:not(:-moz-any(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi))) {
+    text-align: left
+}
+
+.div1.fly-birds-page_3852ca25b2 .div9 .div11 .div12 .split_text3350:not(:is(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi))) {
+    text-align: left
+}
+
+.div1.fly-birds-page_3852ca25b2 .div9 .div11 .div12 .split_text3350:-webkit-any(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi)) {
+    text-align: right
+}
+
+.div1.fly-birds-page_3852ca25b2 .div9 .div11 .div12 .split_text3350:-moz-any(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi)) {
+    text-align: right
+}
+
+.div1.fly-birds-page_3852ca25b2 .div9 .div11 .div12 .split_text3350:is(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi)) {
+    text-align: right
+}
+
+.div1.fly-birds-page_3852ca25b2 .div9 .div11 .div13 {
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    width: 2.69531rem;
+    min-height: .38281rem;
+    margin-top: .15625rem;
+    display: flex
+}
+
+.div1.fly-birds-page_3852ca25b2 .div9 .div11 .div13 .split_text3349 {
+    color: #000;
+    width: 2.69531rem;
+    font-size: .10156rem;
+    line-height: .14063rem
+}
+
+.div1.fly-birds-page_3852ca25b2 .div9 .div11 .div13 .split_text3349:not(:-webkit-any(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi))) {
+    text-align: left
+}
+
+.div1.fly-birds-page_3852ca25b2 .div9 .div11 .div13 .split_text3349:not(:-moz-any(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi))) {
+    text-align: left
+}
+
+.div1.fly-birds-page_3852ca25b2 .div9 .div11 .div13 .split_text3349:not(:is(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi))) {
+    text-align: left
+}
+
+.div1.fly-birds-page_3852ca25b2 .div9 .div11 .div13 .split_text3349:-webkit-any(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi)) {
+    text-align: right
+}
+
+.div1.fly-birds-page_3852ca25b2 .div9 .div11 .div13 .split_text3349:-moz-any(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi)) {
+    text-align: right
+}
+
+.div1.fly-birds-page_3852ca25b2 .div9 .div11 .div13 .split_text3349:is(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi)) {
+    text-align: right
+}
+
+.div1.fly-birds-page_3852ca25b2 .div9 .div11 .div14 {
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    width: 2.62109rem;
+    min-height: .10156rem;
+    margin-top: .93359rem;
+    display: flex
+}
+
+.div1.fly-birds-page_3852ca25b2 .div9 .div11 .div14 .split_text3348 {
+    color: #000;
+    width: 3.62109rem;
+    font-size: .10156rem;
+    line-height: .11719rem
+}
+
+.div1.fly-birds-page_3852ca25b2 .div9 .div11 .div14 .split_text3348:not(:-webkit-any(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi))) {
+    text-align: left
+}
+
+.div1.fly-birds-page_3852ca25b2 .div9 .div11 .div14 .split_text3348:not(:-moz-any(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi))) {
+    text-align: left
+}
+
+.div1.fly-birds-page_3852ca25b2 .div9 .div11 .div14 .split_text3348:not(:is(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi))) {
+    text-align: left
+}
+
+.div1.fly-birds-page_3852ca25b2 .div9 .div11 .div14 .split_text3348:-webkit-any(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi)) {
+    text-align: right
+}
+
+.div1.fly-birds-page_3852ca25b2 .div9 .div11 .div14 .split_text3348:-moz-any(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi)) {
+    text-align: right
+}
+
+.div1.fly-birds-page_3852ca25b2 .div9 .div11 .div14 .split_text3348:is(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi)) {
+    text-align: right
+}
+
+.div1.fly-birds-page_3852ca25b2 .div15 {
+    z-index: 5;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    width: 10rem;
+    height: 4.17969rem;
+    display: flex
+}
+
+.div1.fly-birds-page_3852ca25b2 .div15 .image16 {
+    z-index: 0;
+    width: 10rem;
+    height: 4.17969rem
+}
+
+.div1.fly-birds-page_3852ca25b2 .div15 .div17 {
+    z-index: 1;
+    box-sizing: border-box;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    width: 2.55859rem;
+    min-height: 1.45703rem;
+    margin-top: 1.08203rem;
+    margin-left: -8.11328rem;
+    display: flex
+}
+
+.div1.fly-birds-page_3852ca25b2 .div15 .div17 .div18 {
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    width: 2.55859rem;
+    min-height: 1.05859rem;
+    display: flex
+}
+
+.div1.fly-birds-page_3852ca25b2 .div15 .div17 .div18 .split_text3347 {
+    color: #000;
+    width: 2.55859rem;
+    font-size: .23438rem;
+    line-height: .27344rem
+}
+
+.div1.fly-birds-page_3852ca25b2 .div15 .div17 .div18 .split_text3347:not(:-webkit-any(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi))) {
+    text-align: left
+}
+
+.div1.fly-birds-page_3852ca25b2 .div15 .div17 .div18 .split_text3347:not(:-moz-any(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi))) {
+    text-align: left
+}
+
+.div1.fly-birds-page_3852ca25b2 .div15 .div17 .div18 .split_text3347:not(:is(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi))) {
+    text-align: left
+}
+
+.div1.fly-birds-page_3852ca25b2 .div15 .div17 .div18 .split_text3347:-webkit-any(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi)) {
+    text-align: right
+}
+
+.div1.fly-birds-page_3852ca25b2 .div15 .div17 .div18 .split_text3347:-moz-any(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi)) {
+    text-align: right
+}
+
+.div1.fly-birds-page_3852ca25b2 .div15 .div17 .div18 .split_text3347:is(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi)) {
+    text-align: right
+}
+
+.div1.fly-birds-page_3852ca25b2 .div15 .div17 .div19 {
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    width: 2.20313rem;
+    min-height: .24219rem;
+    margin-top: .15625rem;
+    display: flex
+}
+
+.div1.fly-birds-page_3852ca25b2 .div15 .div17 .div19 .split_text3346 {
+    color: #000;
+    width: 2.20313rem;
+    font-size: .10156rem;
+    line-height: .14063rem
+}
+
+.div1.fly-birds-page_3852ca25b2 .div15 .div17 .div19 .split_text3346:not(:-webkit-any(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi))) {
+    text-align: left
+}
+
+.div1.fly-birds-page_3852ca25b2 .div15 .div17 .div19 .split_text3346:not(:-moz-any(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi))) {
+    text-align: left
+}
+
+.div1.fly-birds-page_3852ca25b2 .div15 .div17 .div19 .split_text3346:not(:is(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi))) {
+    text-align: left
+}
+
+.div1.fly-birds-page_3852ca25b2 .div15 .div17 .div19 .split_text3346:-webkit-any(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi)) {
+    text-align: right
+}
+
+.div1.fly-birds-page_3852ca25b2 .div15 .div17 .div19 .split_text3346:-moz-any(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi)) {
+    text-align: right
+}
+
+.div1.fly-birds-page_3852ca25b2 .div15 .div17 .div19 .split_text3346:is(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi)) {
+    text-align: right
+}
+
+.div1.fly-birds-page_3852ca25b2 .div20 {
+    z-index: 4;
+    box-sizing: border-box;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    width: 10rem;
+    height: 6.44141rem;
+    display: flex
+}
+
+.div1.fly-birds-page_3852ca25b2 .div20 .image21 {
+    z-index: 0;
+    width: 10rem;
+    height: 6.44141rem
+}
+
+.div1.fly-birds-page_3852ca25b2 .div20 .div22 {
+    z-index: 2;
+    box-sizing: border-box;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    width: 6.25rem;
+    min-height: 5.31641rem;
+    margin-top: -6.09375rem;
+    display: flex
+}
+
+.div1.fly-birds-page_3852ca25b2 .div20 .div22 .image23 {
+    z-index: 0;
+    width: 6.25rem;
+    height: 5.31641rem
+}
+
+.div1.fly-birds-page_3852ca25b2 .div20 .div22 .div24 {
+    z-index: 3;
+    box-sizing: border-box;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: flex-start;
+    width: 5.35156rem;
+    min-height: .94141rem;
+    margin-top: -4.52734rem;
+    margin-left: .58594rem;
+    display: flex
+}
+
+.div1.fly-birds-page_3852ca25b2 .div20 .div22 .div24 .div25 {
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    width: 1.36719rem;
+    min-height: .14453rem;
+    display: flex
+}
+
+.div1.fly-birds-page_3852ca25b2 .div20 .div22 .div24 .div25 .split_text3345 {
+    color: #000;
+    width: 1.36719rem;
+    font-size: .14063rem;
+    line-height: .15625rem
+}
+
+.div1.fly-birds-page_3852ca25b2 .div20 .div22 .div24 .div25 .split_text3345:not(:-webkit-any(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi))) {
+    text-align: left
+}
+
+.div1.fly-birds-page_3852ca25b2 .div20 .div22 .div24 .div25 .split_text3345:not(:-moz-any(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi))) {
+    text-align: left
+}
+
+.div1.fly-birds-page_3852ca25b2 .div20 .div22 .div24 .div25 .split_text3345:not(:is(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi))) {
+    text-align: left
+}
+
+.div1.fly-birds-page_3852ca25b2 .div20 .div22 .div24 .div25 .split_text3345:-webkit-any(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi)) {
+    text-align: right
+}
+
+.div1.fly-birds-page_3852ca25b2 .div20 .div22 .div24 .div25 .split_text3345:-moz-any(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi)) {
+    text-align: right
+}
+
+.div1.fly-birds-page_3852ca25b2 .div20 .div22 .div24 .div25 .split_text3345:is(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi)) {
+    text-align: right
+}
+
+.div1.fly-birds-page_3852ca25b2 .div20 .div22 .div24 .image26 {
+    width: 3.37891rem;
+    height: .9375rem;
+    margin-left: .39063rem
+}
+
+.div1.fly-birds-page_3852ca25b2 .div20 .div22 .div27 {
+    z-index: 3;
+    box-sizing: border-box;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: flex-start;
+    width: 5.35156rem;
+    min-height: .94141rem;
+    margin-top: .46875rem;
+    margin-left: .58594rem;
+    display: flex
+}
+
+.div1.fly-birds-page_3852ca25b2 .div20 .div22 .div27 .div28 {
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    width: 1.36719rem;
+    min-height: .14453rem;
+    display: flex
+}
+
+.div1.fly-birds-page_3852ca25b2 .div20 .div22 .div27 .div28 .split_text3344 {
+    color: #000;
+    width: 1.36719rem;
+    font-size: .14063rem;
+    line-height: .15625rem
+}
+
+.div1.fly-birds-page_3852ca25b2 .div20 .div22 .div27 .div28 .split_text3344:not(:-webkit-any(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi))) {
+    text-align: left
+}
+
+.div1.fly-birds-page_3852ca25b2 .div20 .div22 .div27 .div28 .split_text3344:not(:-moz-any(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi))) {
+    text-align: left
+}
+
+.div1.fly-birds-page_3852ca25b2 .div20 .div22 .div27 .div28 .split_text3344:not(:is(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi))) {
+    text-align: left
+}
+
+.div1.fly-birds-page_3852ca25b2 .div20 .div22 .div27 .div28 .split_text3344:-webkit-any(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi)) {
+    text-align: right
+}
+
+.div1.fly-birds-page_3852ca25b2 .div20 .div22 .div27 .div28 .split_text3344:-moz-any(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi)) {
+    text-align: right
+}
+
+.div1.fly-birds-page_3852ca25b2 .div20 .div22 .div27 .div28 .split_text3344:is(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi)) {
+    text-align: right
+}
+
+.div1.fly-birds-page_3852ca25b2 .div20 .div22 .div27 .image29 {
+    width: 3.37109rem;
+    height: .9375rem;
+    margin-left: .39063rem
+}
+
+.div1.fly-birds-page_3852ca25b2 .div20 .div22 .div30 {
+    z-index: 3;
+    box-sizing: border-box;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: flex-start;
+    width: 5.35156rem;
+    min-height: .94141rem;
+    margin-top: .46875rem;
+    margin-left: .58594rem;
+    display: flex
+}
+
+.div1.fly-birds-page_3852ca25b2 .div20 .div22 .div30 .div31 {
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    width: 1.36719rem;
+    min-height: .14453rem;
+    display: flex
+}
+
+.div1.fly-birds-page_3852ca25b2 .div20 .div22 .div30 .div31 .split_text3343 {
+    color: #000;
+    width: 1.36719rem;
+    font-size: .14063rem;
+    line-height: .15625rem
+}
+
+.div1.fly-birds-page_3852ca25b2 .div20 .div22 .div30 .div31 .split_text3343:not(:-webkit-any(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi))) {
+    text-align: left
+}
+
+.div1.fly-birds-page_3852ca25b2 .div20 .div22 .div30 .div31 .split_text3343:not(:-moz-any(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi))) {
+    text-align: left
+}
+
+.div1.fly-birds-page_3852ca25b2 .div20 .div22 .div30 .div31 .split_text3343:not(:is(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi))) {
+    text-align: left
+}
+
+.div1.fly-birds-page_3852ca25b2 .div20 .div22 .div30 .div31 .split_text3343:-webkit-any(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi)) {
+    text-align: right
+}
+
+.div1.fly-birds-page_3852ca25b2 .div20 .div22 .div30 .div31 .split_text3343:-moz-any(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi)) {
+    text-align: right
+}
+
+.div1.fly-birds-page_3852ca25b2 .div20 .div22 .div30 .div31 .split_text3343:is(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi)) {
+    text-align: right
+}
+
+.div1.fly-birds-page_3852ca25b2 .div20 .div22 .div30 .div32_wrap {
+    z-index: 3;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    display: flex;
+    position: relative
+}
+
+.div1.fly-birds-page_3852ca25b2 .div20 .div22 .div30 .div32_wrap .image32 {
+    width: .94141rem;
+    height: .94141rem;
+    margin-left: 1.61328rem
+}
+
+.div1.fly-birds-page_3852ca25b2 .div20 .div22 .div30 .div32_wrap .split_text29_total15 {
+    color: #000;
+    width: .78125rem;
+    font-size: .07422rem;
+    font-weight: 600;
+    line-height: .11719rem;
+    position: absolute;
+    top: .3125rem;
+    left: 2.21875rem
+}
+
+.div1.fly-birds-page_3852ca25b2 .div20 .div22 .div30 .div32_wrap .split_text29_total15:not(:-webkit-any(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi))) {
+    text-align: left
+}
+
+.div1.fly-birds-page_3852ca25b2 .div20 .div22 .div30 .div32_wrap .split_text29_total15:not(:-moz-any(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi))) {
+    text-align: left
+}
+
+.div1.fly-birds-page_3852ca25b2 .div20 .div22 .div30 .div32_wrap .split_text29_total15:not(:is(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi))) {
+    text-align: left
+}
+
+.div1.fly-birds-page_3852ca25b2 .div20 .div22 .div30 .div32_wrap .split_text29_total15:-webkit-any(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi)) {
+    text-align: right
+}
+
+.div1.fly-birds-page_3852ca25b2 .div20 .div22 .div30 .div32_wrap .split_text29_total15:-moz-any(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi)) {
+    text-align: right
+}
+
+.div1.fly-birds-page_3852ca25b2 .div20 .div22 .div30 .div32_wrap .split_text29_total15:is(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi)) {
+    text-align: right
+}
+
+.div1.fly-birds-page_3852ca25b2 .div20 .div33 {
+    z-index: 1;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    width: 6.25rem;
+    min-height: .10156rem;
+    margin-top: .19531rem;
+    display: flex
+}
+
+.div1.fly-birds-page_3852ca25b2 .div20 .div33 .split_text3342 {
+    color: #000;
+    width: 6.25rem;
+    font-size: .10156rem;
+    line-height: .11719rem
+}
+
+.div1.fly-birds-page_3852ca25b2 .div20 .div33 .split_text3342:not(:-webkit-any(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi))) {
+    text-align: left
+}
+
+.div1.fly-birds-page_3852ca25b2 .div20 .div33 .split_text3342:not(:-moz-any(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi))) {
+    text-align: left
+}
+
+.div1.fly-birds-page_3852ca25b2 .div20 .div33 .split_text3342:not(:is(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi))) {
+    text-align: left
+}
+
+.div1.fly-birds-page_3852ca25b2 .div20 .div33 .split_text3342:-webkit-any(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi)) {
+    text-align: right
+}
+
+.div1.fly-birds-page_3852ca25b2 .div20 .div33 .split_text3342:-moz-any(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi)) {
+    text-align: right
+}
+
+.div1.fly-birds-page_3852ca25b2 .div20 .div33 .split_text3342:is(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi)) {
+    text-align: right
+}
+
+.div1.fly-birds-page_3852ca25b2 .div34 {
+    z-index: 3;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    width: 10rem;
+    height: 6.19922rem;
+    display: flex
+}
+
+.div1.fly-birds-page_3852ca25b2 .div34 .image35 {
+    z-index: 0;
+    width: 10rem;
+    height: 6.19922rem
+}
+
+.div1.fly-birds-page_3852ca25b2 .div34 .div36 {
+    z-index: 1;
+    box-sizing: border-box;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    width: 5.97656rem;
+    min-height: .90234rem;
+    margin-top: -5.47656rem;
+    display: flex
+}
+
+.div1.fly-birds-page_3852ca25b2 .div34 .div36 .div37 {
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    width: 5.97656rem;
+    min-height: .51172rem;
+    display: flex
+}
+
+.div1.fly-birds-page_3852ca25b2 .div34 .div36 .div37 .split_text3341 {
+    color: #000;
+    text-align: center;
+    width: 5.97656rem;
+    font-size: .23438rem;
+    line-height: .27344rem
+}
+
+.div1.fly-birds-page_3852ca25b2 .div34 .div36 .div38 {
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    width: 5.24219rem;
+    min-height: .25rem;
+    margin-top: .15625rem;
+    display: flex
+}
+
+.div1.fly-birds-page_3852ca25b2 .div34 .div36 .div38 .split_text3340 {
+    color: #000;
+    text-align: center;
+    width: 5.24219rem;
+    font-size: .10156rem;
+    line-height: .14063rem
+}
+
+.div1.fly-birds-page_3852ca25b2 .div39 {
+    z-index: 2;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    width: 10rem;
+    height: 6.23828rem;
+    display: flex
+}
+
+.div1.fly-birds-page_3852ca25b2 .div39 .image40 {
+    z-index: 0;
+    width: 10rem;
+    height: 6.23828rem
+}
+
+.div1.fly-birds-page_3852ca25b2 .div39 .div41 {
+    z-index: 1;
+    box-sizing: border-box;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    width: 4.96484rem;
+    min-height: 1.05859rem;
+    margin-top: -5.54688rem;
+    display: flex
+}
+
+.div1.fly-birds-page_3852ca25b2 .div39 .div41 .div42 {
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    width: 4.95313rem;
+    min-height: .23828rem;
+    display: flex
+}
+
+.div1.fly-birds-page_3852ca25b2 .div39 .div41 .div42 .split_text3339 {
+    color: #000;
+    text-align: center;
+    width: 4.95313rem;
+    font-size: .23438rem;
+    line-height: .27344rem
+}
+
+.div1.fly-birds-page_3852ca25b2 .div39 .div41 .div43 {
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    width: 5.46094rem;
+    min-height: .24219rem;
+    margin-top: .03906rem;
+    display: flex
+}
+
+.div1.fly-birds-page_3852ca25b2 .div39 .div41 .div43 .split_text3338 {
+    color: #000;
+    text-align: center;
+    width: 5.46094rem;
+    font-size: .23438rem;
+    line-height: .27344rem
+}
+
+.div1.fly-birds-page_3852ca25b2 .div39 .div41 .div44 {
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    width: 4.80469rem;
+    min-height: .37109rem;
+    margin-top: .15625rem;
+    display: flex
+}
+
+.div1.fly-birds-page_3852ca25b2 .div39 .div41 .div44 .split_text3337 {
+    color: #000;
+    text-align: center;
+    width: 4.80469rem;
+    font-size: .10156rem;
+    line-height: .14063rem
+}
+
+.div1.fly-birds-page_3852ca25b2 .div45 {
+    z-index: 1;
+    box-sizing: border-box;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    width: 10rem;
+    height: 5.52344rem;
+    display: flex
+}
+
+.div1.fly-birds-page_3852ca25b2 .div45 .image46 {
+    z-index: 0;
+    width: 10rem;
+    height: 5.52344rem
+}
+
+.div1.fly-birds-page_3852ca25b2 .div45 .div47 {
+    z-index: 3;
+    box-sizing: border-box;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    width: 5.46094rem;
+    min-height: .77344rem;
+    margin-top: -4.88281rem;
+    display: flex
+}
+
+.div1.fly-birds-page_3852ca25b2 .div45 .div47 .div48 {
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    width: 5.46094rem;
+    min-height: .23828rem;
+    display: flex
+}
+
+.div1.fly-birds-page_3852ca25b2 .div45 .div47 .div48 .split_text3336 {
+    color: #000;
+    text-align: center;
+    width: 5.46094rem;
+    font-size: .23438rem;
+    line-height: .27344rem
+}
+
+.div1.fly-birds-page_3852ca25b2 .div45 .div47 .div49 {
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    width: 4.60938rem;
+    min-height: .38281rem;
+    margin-top: .15625rem;
+    display: flex
+}
+
+.div1.fly-birds-page_3852ca25b2 .div45 .div47 .div49 .split_text3335 {
+    color: #000;
+    text-align: center;
+    width: 4.60938rem;
+    font-size: .10156rem;
+    line-height: .14063rem
+}
+
+.div1.fly-birds-page_3852ca25b2 .div45 .image50 {
+    z-index: 1;
+    width: 6.25rem;
+    height: 3.17578rem;
+    margin-top: .62109rem
+}
+
+.div1.fly-birds-page_3852ca25b2 .div45 .div51 {
+    z-index: 2;
+    flex-flow: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 5.46875rem;
+    margin-top: -2.8125rem;
+    display: flex
+}
+
+.div1.fly-birds-page_3852ca25b2 .div45 .div51 .icon_box {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 20%;
+    display: flex
+}
+
+.div1.fly-birds-page_3852ca25b2 .div45 .div51 .icon_box .image_icon {
+    width: .48828rem;
+    height: .48828rem
+}
+
+.div1.fly-birds-page_3852ca25b2 .div45 .div51 .icon_box .text_icon {
+    color: #000;
+    text-align: center;
+    width: .9375rem;
+    margin-top: .11719rem;
+    font-size: .10156rem;
+    line-height: .16406rem
+}
+
+.div1.fly-birds-page_3852ca25b2 .div45 .div51 .icon_box:nth-of-type(n+6) {
+    margin-top: .3125rem
+}
+
+.div1.fly-birds-page_3852ca25b2 .div84 {
+    z-index: 1;
+    box-sizing: border-box;
+    justify-content: flex-start;
+    align-items: center;
+    width: 10rem;
+    height: 2.86719rem;
+    display: flex;
+    position: relative
+}
+
+.div1.fly-birds-page_3852ca25b2 .div84 .image85 {
+    z-index: 0;
+    width: 10rem;
+    height: 2.86719rem
+}
+
+.div1.fly-birds-page_3852ca25b2 .div84 .specs_link {
+    box-sizing: border-box;
+    opacity: .8;
+    border: .01172rem solid #000;
+    border-radius: .03906rem;
+    justify-content: space-between;
+    align-items: center;
+    min-width: 1.5rem;
+    min-height: .28906rem;
+    padding-right: .15625rem;
+    display: flex;
+    position: absolute;
+    top: 1.71875rem;
+    left: 6.09375rem
+}
+
+.div1.fly-birds-page_3852ca25b2 .div84 .specs_link .split_text_link {
+    box-sizing: border-box;
+    color: #000;
+    text-align: center;
+    opacity: .8;
+    justify-content: center;
+    align-items: center;
+    min-width: .78125rem;
+    min-height: .28906rem;
+    padding: 0 .15625rem;
+    font-size: .125rem;
+    font-weight: 700;
+    line-height: 1.2;
+    display: flex
+}
+
+.div1.fly-birds-page_3852ca25b2 .div84 .specs_link .split_row_link {
+    background-image: var(--specs-row-bg-img);
+    background-position: 0;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    width: .36719rem;
+    height: .18359rem;
+    background-position: 50% !important
+}
+
+.div1.fly-birds-page_3852ca25b2 .div89 {
+    z-index: 1;
+    box-sizing: border-box;
+    background-color: #fff;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    width: 10rem;
+    min-height: .58594rem;
+    padding: .78125rem 0;
+    display: flex
+}
+
+.div1.fly-birds-page_3852ca25b2 .div89 .div91 {
+    z-index: 2;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    width: 6.25rem;
+    min-height: .11719rem;
+    display: flex
+}
+
+.div1.fly-birds-page_3852ca25b2 .div89 .div91 .split_text3323 {
+    color: #454545;
+    width: 6.25rem;
+    font-size: .10156rem;
+    line-height: .11719rem
+}
+
+.div1.fly-birds-page_3852ca25b2 .div89 .div91 .split_text3323:not(:-webkit-any(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi))) {
+    text-align: left
+}
+
+.div1.fly-birds-page_3852ca25b2 .div89 .div91 .split_text3323:not(:-moz-any(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi))) {
+    text-align: left
+}
+
+.div1.fly-birds-page_3852ca25b2 .div89 .div91 .split_text3323:not(:is(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi))) {
+    text-align: left
+}
+
+.div1.fly-birds-page_3852ca25b2 .div89 .div91 .split_text3323:-webkit-any(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi)) {
+    text-align: right
+}
+
+.div1.fly-birds-page_3852ca25b2 .div89 .div91 .split_text3323:-moz-any(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi)) {
+    text-align: right
+}
+
+.div1.fly-birds-page_3852ca25b2 .div89 .div91 .split_text3323:is(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi)) {
+    text-align: right
+}
+
+.div1.fly-birds-page_3852ca25b2 .div89 .div92 {
+    z-index: 1;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    width: 6.25rem;
+    min-height: .42969rem;
+    margin-top: .03906rem;
+    display: flex
+}
+
+.div1.fly-birds-page_3852ca25b2 .div89 .div92 .split_text3322 {
+    color: #454545;
+    width: 6.25rem;
+    font-size: .10156rem;
+    line-height: .11719rem
+}
